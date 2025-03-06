@@ -1,5 +1,3 @@
-# Tutorial flujo de trabajo en Git
-
 ## **¿Qué aprenderá?**
 
 Al finalizar este tutorial el estudiante estará en capacidad de usar un flujo de trabajo en Git.
@@ -11,18 +9,6 @@ Para realizar este taller Ud. debe:
 
 1. Tener una conexión a internet
 
-\
-\
-\
-\
-\
-\
-\
-
-
-
-# ********
-
 # **Ramas**
 
 Para el flujo de trabajo de Git se usarán las siguientes ramas. :
@@ -32,7 +18,6 @@ Para el flujo de trabajo de Git se usarán las siguientes ramas. :
 - **feature** serán las ramas sobre las que los desarrolladores trabajarán normalmente. Llevan por defecto el prefijo **feature/** seguido del nombre de la rama (ej: **feature/implementBookEntity**). Nacen desde la rama master y mueren cuando son fusionadas.
 
 - **bugfix** serán las ramas en las que los desarrolladores corregirán los posibles errores. Llevan por defecto el prefijo **bugfix/** seguido del nombre del feature en el cual está el error (ej: **bugfix/implementBookEntity**). Nacen desde la rama master y mueren cuando son fusionadas.
-
 
 # **Creación de la rama feature**
 
@@ -52,22 +37,16 @@ Cada integrante, cuando haya realizado los cambios en el proyecto, agregará los
 
     git push origin feature/prueba
 
-
 # **Creación del Pull request (feature - master)**
 
 Cada integrante después de haber subido los cambios a la rama de feature irá a la página de GitHub, se ubicará en el repositorio y en el menú Pull requests hará clic en el botón New pull request:
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdMjQ93vL2yGoCY5yflUihHMXcoXWYDbk1IKNRafRzJpVmN5bOCu1uMYEEJ_yutEL9w34EegiyZdYraPtHlQjlgltnk9PErCPBwDviXV66Hw8JSQ57JVpM8pP1ONoW-fF4PhgBIbg?key=NyXYmkpW8XVFV4QB_ratBiIg)
 
-\
-
 
 Luego, seleccionará como **base** la rama master y como **compare** la rama de la feature o del bugfix y hará click en Create pull request:
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdCg4XX2NY77KakZHBwDTgKB-jj1OtCNkAFRYkFfZcMregVPasqlQbU8rnV-GQk_H6s40UM8vM0QEqOalguOHHKayQk7Pa2EVHO-mddCUBM57FluqDGNeDdRXeKNqwQILTH5RwR7w?key=NyXYmkpW8XVFV4QB_ratBiIg)
-
-\
-
 
 
 # **Aprobación del Pull Request**
@@ -76,17 +55,12 @@ Un integrante diferente del que creó el Pull Request deberá revisarlo y aproba
 
 Para aprobar el Pull Request el integrante encargado de la revisión deberá ubicarse en la rama maestra, y mezclar (merge) los cambios con la rama de la feature.
 
-\
-
 
     git checkout master
 
     git merge origin feature/prueba
 
 El encargado de la aprobación deberá abril el proyecto y verificar que se cumplan las reglas que se hayan definido. Si todo se cumple, puede subir los cambios con el siguiente comando:
-
-\
-
 
     git push
 
