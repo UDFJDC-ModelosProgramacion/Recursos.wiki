@@ -2,4 +2,4 @@
 
 ### [Uso de GitHub](UsoGitHub)
 
-### [Uso de Modelio](Modelio y Papyrus)
+### [Uso de Modelio y Papyrus](Modelio)
