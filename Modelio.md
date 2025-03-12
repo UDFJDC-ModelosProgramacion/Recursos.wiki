@@ -3,7 +3,7 @@
 
 Para realizar modelos UML podemos utilizar varias herramientas, dos de ellas son Modelio y Eclipse Papyrus. A continuación, proveemos instrucciones de uso de cada una de esas herramientas. 
 
-|                                                                                                                                     |
+|                                                                                                                                    |
 | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Nota: Recomendamos utilizar Eclipse Papyrus en sistema operativo macOS ya que Modelio no es compatible con este sistema operativo.  |
 
@@ -13,7 +13,6 @@ Para realizar modelos UML podemos utilizar varias herramientas, dos de ellas son
 Modelio es una herramienta de modelado y arquitectura de software que permite a los usuarios crear diagramas UML (Lenguaje de Modelado Unificado) y BPMN (Notación de Modelado de Procesos de Negocio). Diseñada para facilitar la ingeniería de software y el modelado de sistemas, Modelio proporciona un entorno intuitivo para el análisis, diseño y documentación de aplicaciones y procesos empresariales. 
 
 Actualmente, está disponible la Versión de Modelio 5.4.1
-
 
 ## **Temas a tratar**
 
