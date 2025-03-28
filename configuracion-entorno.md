@@ -11,8 +11,6 @@ Para realizar este taller Ud. debe:
 
 2. Un equipo con sistema operativo Windows 10 u 11
 
-# ********
-
 # **Software requerido**
 
 Descargue los siguientes programas. Para la fecha de elaboración de este tutorial, estas son las versiones probadas.
