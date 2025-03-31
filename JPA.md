@@ -1,7 +1,3 @@
-![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
-
-# ![](https://i.imgur.com/TxMjTBf.png) <a id="1modelo"></a> Modelo de entidades en la Persistencia con JPA.
-
 * [Introducción](#1Intro)
 * [El mapeo de los objetos a las tablas](11mapeo)
   * [Anotaciones básicas para definir las Entidades](12anotaciones)
@@ -234,6 +230,3 @@ Sirven para anotar atributos cuyo tipo es una colección de objetos de alguna cl
 Sirven para anotar atributos cuyo tipo es una clase anotada con `@Entity`.
 
 Una relación `OneToOne` en Java es cuando el objeto origen tiene un atributo que hace referencia a otro objeto destino. Las relaciones en Java y JPA son unidireccionales, es decir, si un objeto origen hace referencia a un objeto destino no existe ninguna garantía de que el objeto destino también tenga una relación hacia el objeto origen, a menos que la relación inversa sea definida explícitamente. Esto es diferente en una base de datos relacional, en el que las relaciones se definen a través de llaves foráneas y las consultas, en ambos sentidos, se pueden realizar utilizando estas llaves.
-
----
-Este libro fue creado para el curso ISIS2603 Desarrollo de Sw en Equipos en la Universidad de los Andes. © Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
