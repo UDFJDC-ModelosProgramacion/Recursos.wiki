@@ -114,9 +114,7 @@ El siguiente es el contenido completo de esa clase:
 
 # **Implementación de la clase BookEntity**
 
-Ahora vamos a analizar la implementación de la clase `BookEntity`. Tenga en cuenta que si quiere replicar este ejercicio en VS Code debe crear un archivo denominado BookEntity.java el cual se ubica en la carpeta `entities` tal como se observa en la siguiente imagen:
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcY2i9JR51AFW5x5tE0GAWgS0ZT3sGsCgSOvK38f4F8uLPUf1wz6WYlj-Q7JRe6F4UXawbIH5u26EqCPNmXktjxxoI4OQA2_B8SMGgn3KBqw_rsCjWp7ZO9FTLOOvfEOwwS2oAz06dK_4wzOfNdRLieNmFe?key=taT7b6IIuaqtfWzFCTd4KQ)
+Ahora vamos a analizar la implementación de la clase `BookEntity`. Tenga en cuenta que si quiere replicar este ejercicio en VS Code debe crear un archivo denominado BookEntity.java el cual se ubica en la carpeta `entities`.
 
 Este es el contenido del archivo BookEntity.java:
 
