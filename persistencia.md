@@ -307,8 +307,6 @@ En el paquete `repositories` del proyecto encontramos toda la capa de persistenc
 
 Si quiere replicar el ejemplo, en la carpeta repositories agregue un nuevo archivo denominado BookRepository.java.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfRnC-NvU35sqpe6JVaYXOaiKSZqAKYTLQALr9fWmP6zNRSNwFiV6NF8wtjmVYOQW0heG4Es8P1JOcahewQ4h-No0R2N8CaLXnLmEt8cPFW1bPNq0JrGILkBXmVvh3MmAly8oqSYZLIEoHgI078hPqI4A3y?key=taT7b6IIuaqtfWzFCTd4KQ)
-
 Revisemos el contenido del archivo BookRepository.java:
 
     package co.edu.udistital.mp.bookstore.repositories;
