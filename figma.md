@@ -18,11 +18,9 @@ Dentro de sus principales características encontramos:
 El siguiente tutorial tiene como finalidad acercar al desarrollador web al uso básico de Figma para leer y comprender prototipos de diseño.
 
 1. Cree una cuenta en Figma. [Enlace Figma](https://www.figma.com/) 
-2. Realice una copia local del siguiente proyecto [Link Prototipo Frenchie](https://www.figma.com/file/ZJS9WanXUVNaa2jl0W0fI5/Figma-para-Frontends?node-id=1%3A2), para esto seleccione el icóno de Figma en la barra superior **-> Files -> Save local copy.** el cual descargará un archivo .fig.
+2. Descargue este archivo en su PC
+3. Importe el archivo desde Figma. Para esto, luego de loguearse, vaya a la página principal, y en el botón de la parte superior haga click en Create > Import y seleccione el archivo .fig descargado. 
 
-![Descargar copia local](https://i.imgur.com/Y50k48ll.png)
-
-3. Abra el archivo que acaba de descargar desde Figma usando la cuenta previamente creada. A este punto usted deberá tener una copia del proyecto Frencie asociado a su cuenta.
 4. Es importante reconocer las distintas zonas de trabajo de Figma. Para esto realice una exploración de los siguientes elementos: 
 
 **Menú principal:** Ofrece la mayoría de las funcionalidades de Figma, entre otras permite:
