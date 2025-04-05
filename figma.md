@@ -3,7 +3,6 @@
 * Identificar las principales características de la herramienta Figma para el diseño de prototipos de interfaces de usuario.
 * Diseñar un prototipo para versión móvil mediante la reutilización de componentes.
 
-
 ## Figma
 Figma es un editor de gráficos vectorial y una herramienta de generación de prototipos, principalmente basada en la web, con características off-line adicionales habilitadas por aplicaciones de escritorio en macOS y Windows.
 
@@ -17,9 +16,9 @@ Dentro de sus principales características encontramos:
 
 El siguiente tutorial tiene como finalidad acercar al desarrollador web al uso básico de Figma para leer y comprender prototipos de diseño.
 
-1. Cree una cuenta en Figma. [Enlace Figma](https://www.figma.com/) 
-2. Descargue este archivo en su PC
-3. Importe el archivo desde Figma. Para esto, luego de loguearse, vaya a la página principal, y en el botón de la parte superior haga click en Create > Import y seleccione el archivo .fig descargado. 
+1. Cree una cuenta en [Figma](https://www.figma.com/) 
+2. Descargue [este archivo](https://github.com/UDFJDC-ModelosProgramacion/Recursos/raw/refs/heads/main/Diagrams/Travel.fig) en su PC
+3. Importe el archivo desde Figma. Para esto, luego de autenticarse, vaya a la página principal, y en el botón de la parte superior haga click en Create > Import y seleccione el archivo .fig previamente descargado. 
 
 4. Es importante reconocer las distintas zonas de trabajo de Figma. Para esto realice una exploración de los siguientes elementos: 
 
