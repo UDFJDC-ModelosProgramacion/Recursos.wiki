@@ -1,31 +1,8 @@
-Tutorial Lógica en Spring
-
-|                   |                                                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Summary**       | En tutorial, lo guiará a través de los pasos necesarios para la implementación  de la lógica del ejemplo de bookstore                                                                       |
-| **URL**           | ISIS2603\_Logica                                                                                                                                                                            |
-| **Category**      | isis2603                                                                                                                                                                                    |
-| **Environment**   |                                                                                                                                                                                             |
-| **Status**        | published                                                                                                                                                                                   |
-| **Feedback Link** |                                                                                                                                                                                             |
-| **Author**        | dseuniandes                                                                                                                                                                                 |
-| **To test**       | [https://codelabs-preview.appspot.com/?file\_id=](https://codelabs-preview.appspot.com/?file_id=1I5nb-VHWkrsf2jN7yHuNwBBA2aCCjhdgG4M_q4tP3dI)1tBLIYeEeas0o3ooa8iUbDVvMNxT1w7WS7UzyAMFt0\_A  |
-
-\
-\
-\
-
-
-
-# **Introducción**
-
-Duration: 60:00
-
+# Tutorial Lógica en Spring
 
 ## **¿Qué aprenderá?**
 
 Al finalizar este tutorial el estudiante estará en capacidad de realizar la implementación de la lógica de una entidad junto con las pruebas unitarias utilizando el framework Spring Boot.
-
 
 ## **¿Qué necesita?**
 
@@ -43,9 +20,6 @@ Para realizar este tutorial Ud. debe:
 # **Descripción de la aplicación que se va a construir**
 
 El siguiente diagrama muestra el modelo conceptual del ejemplo: 
-
-\
-
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcx3igxOPpUqthckt2T6pCgfeCKYhxpJSwE_F9-uKuc4qDbS0iPJkbPsLfl7zIvFqKk1S5ceM_5m3OsaW10ryYImFLlteT5ezO25_S1TIZ3hck6s3E_ZYHwnco7Apy-MM6t__J9fRObrthRAV57lwHPnut2?key=R4_vi-PKOLh5UgoTLuV_Pw)
 
@@ -76,30 +50,69 @@ Tenemos un atributo bookRepository de tipo BookRepository anotado con @Autowired
 
 Luego, como se explicará más adelante en este documento, se crearán los métodos de la lógica y posteriormente se implementarán las pruebas. 
 
-
 # **Implementar las pruebas de lógica**
 
 Una vez implementados los métodos de la lógica el siguiente paso es desarrollar las pruebas unitarias. 
 
 Las pruebas se especifican en la siguiente carpeta:
 
-\
 
-
-    src/test/java/co/edu/uniandes/dse/project-name/services
+    src/test/java/co/edu/udistrital/mdp/project-name/services
 
 La convención de nombramiento de las clases que implementan las pruebas será el nombre de la entidad seguido de los sufijos `ServiceTest`, por ejemplo `BookServiceTest`.
 
 Analicemos la prueba del servicio BookService.
 
-\
 
+```
+@DataJpaTest
+@Transactional
+@Import(BookService.class)
+class BookServiceTest {
+  @Autowired
+  private BookService bookService;
 
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `@DataJpaTest``@Transactional``@Import(BookService.class)``class BookServiceTest {``@Autowired``private BookService bookService;``@Autowired``private TestEntityManager entityManager;``private PodamFactory factory = new PodamFactoryImpl();``private List<BookEntity> bookList = new ArrayList<>();``private List<EditorialEntity> editorialList = new ArrayList<>();``/**`` * Configuración inicial de la prueba.`` */``@BeforeEach``void setUp() {``clearData();``insertData();``}``/**`` * Limpia las tablas que están implicadas en la prueba.`` */``private void clearData() {``entityManager.getEntityManager().createQuery("delete from BookEntity");``entityManager.getEntityManager().createQuery("delete from EditorialEntity");``entityManager.getEntityManager().createQuery("delete from AuthorEntity");``}``/**`` * Inserta los datos iniciales para el correcto funcionamiento de las pruebas.`` */``private void insertData() {``for (int i = 0; i < 3; i++) {``EditorialEntity editorialEntity = factory.manufacturePojo(EditorialEntity.class);``entityManager.persist(editorialEntity);``editorialList.add(editorialEntity);``}``for (int i = 0; i < 3; i++) {``BookEntity bookEntity = factory.manufacturePojo(BookEntity.class);``bookEntity.setEditorial(editorialList.get(0));``entityManager.persist(bookEntity);``bookList.add(bookEntity);``}``AuthorEntity authorEntity = factory.manufacturePojo(AuthorEntity.class);``entityManager.persist(authorEntity);``authorEntity.getBooks().add(bookList.get(0));``bookList.get(0).getAuthors().add(authorEntity);``}`… |
+  @Autowired
+  private TestEntityManager entityManager;
 
-\
+  private PodamFactory factory = new PodamFactoryImpl();
+  private List<BookEntity> bookList = new ArrayList<>();
+  private List<EditorialEntity> editorialList = new ArrayList<>();
+  
+  /**
+   * Configuración inicial de la prueba.
+  */
+  
+  @BeforeEach
+  void setUp() {
+    clearData();
+    insertData();
+  }
+
+  private void clearData() {
+    entityManager.getEntityManager().createQuery("delete from BookEntity");
+    entityManager.getEntityManager().createQuery("delete from EditorialEntity");
+    entityManager.getEntityManager().createQuery("delete from AuthorEntity");
+  }
+  private void insertData() {
+    for (int i = 0; i < 3; i++) {
+      EditorialEntity editorialEntity = factory.manufacturePojo(EditorialEntity.class);
+      entityManager.persist(editorialEntity);
+      editorialList.add(editorialEntity);
+    }
+    for (int i = 0; i < 3; i++) {
+      BookEntity bookEntity = factory.manufacturePojo(BookEntity.class);
+      bookEntity.setEditorial(editorialList.get(0));
+      entityManager.persist(bookEntity);
+      bookList.add(bookEntity);
+    }
+    AuthorEntity authorEntity = factory.manufacturePojo(AuthorEntity.class);
+    entityManager.persist(authorEntity);
+    authorEntity.getBooks().add(bookList.get(0));
+    bookList.get(0).getAuthors().add(authorEntity);
+ }
+
+```
 
 
 La clase tiene 3 anotaciones:
