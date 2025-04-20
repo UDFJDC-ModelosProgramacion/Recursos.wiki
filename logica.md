@@ -147,8 +147,6 @@ Para este caso se ha definido una lista de entidades que ayudarán a crear las p
 
 El siguiente paso es la configuración inicial de la prueba. Esto se hace en el método `setUp` anotado por `@BeforeEach`, lo que indica que este método se ejecuta antes de cada test.  En este método se hace el llamado a los métodos `clearData` e `insertData`. El primero borra los datos de las tablas implicadas en las pruebas y el segundo se encarga de insertar registros con ayuda del `EntityManager` y se guardan en una lista.
 
-\
-
 
     @BeforeEach
 
@@ -215,12 +213,6 @@ Luego se valida que el atributo `isbn` no sea ni nulo ni una cadena vacía. Tamb
 
 Si todas las validaciones son exitosas, se llama al método `save` del repositorio y se retorna la entidad la cual tendrá el id del libro generado por la base de datos. 
 
-\
-
-
- 
-
-
 # **Prueba createBook**
 
     @Test
@@ -257,13 +249,9 @@ En esta prueba se inicia creando un nueva instancia de `BookEntity` con datos al
 
 Con ayuda del entity manager se busca en la base de datos el libro con el nuevo id y se validan que todos los atributos de libro almacenado correspondan con los datos del objeto `newEntity`. 
 
-\
-
-
 
 # **Prueba createBook con isbn inválido (cadena vacía)**
 
-\
 
 
     @Test
@@ -286,14 +274,8 @@ Con ayuda del entity manager se busca en la base de datos el libro con el nuevo 
 
 En esta prueba se crea un libro con datos generados por Podam. Se setea una editorial existente, pero se setea un isbn que corresponde a una cadena vacía. Se espera entonces que el servicio lance una excepción de tipo IllegalOperationException.
 
-\
-\
-
-
 
 # **Prueba createBook con isbn inválido (nulo)**
-
-\
 
 
     @Test
@@ -316,13 +298,10 @@ En esta prueba se crea un libro con datos generados por Podam. Se setea una edit
 
 En esta prueba se crea un libro con datos generados por Podam. Se setea una editorial existente, pero se setea un isbn nulo. Se espera entonces que el servicio lance una excepción de tipo IllegalOperationException.
 
-\
-
 
 
 # **Prueba createBook con isbn inválido (existente)**
 
-\
 
 
     @Test
@@ -345,14 +324,11 @@ En esta prueba se crea un libro con datos generados por Podam. Se setea una edit
 
 En esta prueba se crea un libro con datos generados por Podam. Se setea una editorial existente, pero se setea un isbn correspondiente a un libro que está almacenado previamente (el que está en la posición inicial de la lista bookList). Se espera entonces que el servicio lance una excepción de tipo IllegalOperationException.
 
-\
-\
 
 
 
 # **Prueba createBook con editorial inválida (no existente)**
 
-\
 
 
     @Test
@@ -379,13 +355,7 @@ En esta prueba se crea un libro con datos generados por Podam. Se setea una edit
 
 En esta prueba se crea un libro con datos generados por Podam. Se setea una editorial con el id 0 la cual no existe en la base de datos. Se espera entonces que el servicio lance una excepción de tipo IllegalOperationException.
 
-\
-
-
-
 # **Prueba createBook con editorial inválida (nula)**
-
-\
 
 
     @Test
@@ -408,11 +378,6 @@ En esta prueba se crea un libro con datos generados por Podam. Se setea una edit
 
 En esta prueba se crea un libro con datos generados por Podam. Se setea el valor null en el atributo editorial. Se espera entonces que el servicio lance una excepción de tipo IllegalOperationException.
 
-\
-\
-\
-
-
 
 # **Obtener todos los libros**
 
@@ -430,9 +395,6 @@ Este método usa el método findAll del repositorio que traerá todos los libros
 
 
 # **Prueba getBooks**
-
-\
-
 
     @Test
 
@@ -490,8 +452,6 @@ Este método busca un libro por id. Recibe como parámetro el id del libro que s
 
 # **Prueba getBook**
 
-\
-
 
     @Test
 
@@ -519,9 +479,6 @@ En esta prueba, con ayuda del método `getBook` del servicio se obtiene el libro
 
 
 # **Prueba getBook libro no existente**
-
-\
-
 
     @Test
 
@@ -575,9 +532,6 @@ También se valida que el isbn que se proporciona sea válido. Si esto es correc
 
 # **Prueba updateBook**
 
-\
-
-
     @Test
 
     void testUpdateBook() throws EntityNotFoundException, IllegalOperationException {
@@ -610,15 +564,7 @@ En esta prueba se toma el libro almacenado en la posición inicial de la lista `
 
 Ahora se verifica que los datos del libro consultado con el entity manager correspondan con los que están en el objeto denominado `pojoEntity`. 
 
-\
-\
-
-
-
 # **Prueba updateBook libro invalido (no existente)**
-
-\
-
 
     @Test
 
@@ -640,8 +586,6 @@ En esta prueba se intenta actualizar un libro con un id que no existe; por tanto
 
 
 # **Prueba updateBook libro invalido (isbn vacío)**
-
-\
 
 
     @Test
@@ -668,8 +612,6 @@ En esta prueba se intenta actualizar un libro que existe pero al que se le ha ac
 
 
 # **Prueba updateBook libro invalido (isbn nulo)**
-
-\
 
 
     @Test
@@ -702,9 +644,6 @@ Este método recibe el id del libro que se quiere eliminar. Si el libro con ese 
 En este método también se valida que el libro no tenga autores asociados. En caso de tenerlos también se lanza una excepción. 
 
 Si la validación es correcta se invoca al método `deleteById` del repositorio. Este método no tiene un retorno. 
-
-\
-
 
     @Transactional
 
@@ -748,9 +687,6 @@ Si la validación es correcta se invoca al método `deleteById` del repositorio.
     }
 
 En esta prueba se toma el libro que está en la primera posición de la lista `bookList`. Se llama al método `deleteBook` del servicio pasando el id de ese libro. Luego, con ayuda del entity manager se busca ese libro y se espera que el resultado sea nulo ya que debió eliminarse. 
-
-\
-
 
 
 # **Prueba deleteBook libro inválido (no existe)**
