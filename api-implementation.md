@@ -6,7 +6,7 @@ Para este ejemplo se tiene el recurso Book, por tanto se debe crear una clase `B
 
 Esta clase se debe agregar en el paquete dto. 
 
-    package co.edu.udistrital.dse.bookstore.dto;
+    package co.edu.udistrital.mp.bookstore.dto;
 
     import java.util.Date;
 
@@ -38,7 +38,7 @@ Tenga en cuenta que en la clase BookEntity se tienen asociaciones con cardinalid
 
 El siguiente es el contenido de la clase BookDetailDTO.java:
 
-    package co.edu.udistrital.dse.bookstore.dto;
+    package co.edu.udistrital.mp.bookstore.dto;
 
     import java.util.ArrayList;
 
