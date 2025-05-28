@@ -20,4 +20,6 @@
 
 ### [Diseño del API](api-design)
 
+### [Representaciones](representaciones)
+
 ### [Implementación API](api-implementation)
