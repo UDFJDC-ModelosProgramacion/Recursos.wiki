@@ -177,7 +177,7 @@ El proceso de crear la editorial y los libros no se incluye en este tutorial por
 
 |                                                        |
 | ------------------------------------------------------ |
-| <https://github.com/Uniandes-isis2603/bookstore-back>  |
+| <https://github.com/UDFJDC-ModelosProgramacion/bookstore-back>  |
 
 Simplemente asumiremos que los ids de los libros quedaron almacenados en las variables {{book\_id\_1}} y {{book\_id\_2}}.
 
