@@ -18,6 +18,8 @@
 
 ### [Lógica](logica)
 
+### [API REST](api-rest)
+
 ### [Diseño del API](api-design)
 
 ### [Representaciones](representaciones)
