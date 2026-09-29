@@ -1,0 +1,26 @@
+# Ejecutar las pruebas del API desde Jenkins
+
+Para ejecutar las pruebas del API desde Jenkins solo necesita descomentar estas líneas del archivo pom.xml de su proyecto:
+
+```xml
+<!-- Remover esta línea
+<execution>
+ <id>integration-tests-composed-collection</id>
+ <phase>integration-test</phase>
+ <goals>
+  <goal>exec</goal>
+ </goals>
+ <configuration>
+  <executable>newman</executable>
+  <commandlineArgs>
+   run it/composed.collection.json -e collections/EntornoIT.postman_environment.json
+  </commandlineArgs>
+ </configuration>
+</execution> 
+remover esta linea-->
+```
+
+El código anterior ejecuta, en la fase de testing de Maven, el comando `newman run` sobre una colección denominada _it/composed.collection.json_. Esta colección combina de forma automática todas las colecciones de la carpeta _collections_ del proyecto. 
+
+
+`newman run it/composed.collection.json`
