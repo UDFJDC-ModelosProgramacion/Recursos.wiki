@@ -1,4 +1,4 @@
-## Recursos para la asignatura Programación Avanzada
+## Recursos para la asignatura Modelos de Programación
 
 ### [Uso de GitHub](UsoGitHub)
 
@@ -27,5 +27,7 @@
 ### [Implementación API](api-implementation)
 
 ### [Pruebas API](pruebas-api)
+
+### [Ejecutar Postman desde VSCode](postman-vscode)
 
 ### [Ejecutar Postman desde Jenkins](postman-jenkins)
